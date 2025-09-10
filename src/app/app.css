@@ -1,0 +1,22 @@
+#card-list{
+    display:flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.centered{
+    margin-top: 40px;
+    text-align: center; 
+}
+
+.boutonAdd{
+    margin-bottom: 20px;     /* espace sous le bouton */
+  padding: 10px 20px;      /* espace interne pour agrandir le bouton */
+  border-radius: 6px;      /* coins arrondis */
+  background-color: #4AA8D8; /* couleur bleu clair type Pokémon */
+  color: white;
+  border: none;
+  cursor: pointer;
+}

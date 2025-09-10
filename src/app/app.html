@@ -1,0 +1,17 @@
+<app-searchbar [(search)]="search"></app-searchbar>
+<div id="card-list">
+  @for (monster of filteredMonsters(); track monster) {
+    <app-playing-card  [monster]="monster"/>
+  }@empty {
+    <div class="centered">No monsters found !</div>
+  }
+</div> 
+
+@if (filteredMonsters().length> 0) {
+  <div class="centered">Found {{filteredMonsters().length}} monsters !</div>
+}
+<div class="centered"><button class="boutonAdd" (click)="addMonster()">Add Generic Monster</button></div>
+
+
+
+
